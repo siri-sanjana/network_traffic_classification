@@ -1,9 +1,7 @@
-# Network Traffic Classification for VPN and Non-VPN Detection
+# Computer Security Project
 
 ## About
-This project focuses on the classification of network traffic into VPN and Non-VPN categories. Using a variety of machine learning models and feature extraction techniques, the system identifies the presence of a Virtual Private Network (VPN) in encrypted network traffic. The goal is to provide a robust mechanism for traffic analysis in a security-conscious environment.
-
-The classification is performed on traffic datasets with different timeframes (15s, 30s, 60s, and 120s) to understand the impact of observation duration on classification accuracy.
+A machine learning based network traffic classification system designed to detect VPN usage in encrypted traffic patterns using feature analysis across multiple time-window configurations.
 
 ## Project Structure
 - `convert_data.py`: Pre-processing and conversion of raw network traffic data.
