@@ -1,4 +1,4 @@
-# Computer Security Project
+# Network Traffic Classification
 
 ## About
 A machine learning based network traffic classification system designed to detect VPN usage in encrypted traffic patterns using feature analysis across multiple time-window configurations.
